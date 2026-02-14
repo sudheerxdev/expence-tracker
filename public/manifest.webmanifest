@@ -1,0 +1,16 @@
+{
+  "name": "Premium Expense Tracker",
+  "short_name": "ExpensePro",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0ea5e9",
+  "description": "A modern expense tracker with local-first storage, charts, filters, and export tools.",
+  "icons": [
+    {
+      "src": "/assets/graphics/dashboard-preview-placeholder.svg",
+      "sizes": "1200x630",
+      "type": "image/svg+xml"
+    }
+  ]
+}
